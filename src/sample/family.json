@@ -1,0 +1,346 @@
+{
+ "title": "The Merrow family",
+ "subject": "ada",
+ "sample": true,
+ "people": [
+  {
+   "id": "ada",
+   "given": "Ada",
+   "surname": "Merrow",
+   "sex": "F",
+   "birth": {
+    "date": null,
+    "place": null
+   },
+   "death": null,
+   "father": "jonah",
+   "mother": "ines",
+   "living": true
+  },
+  {
+   "id": "theo",
+   "given": "Theo",
+   "surname": "Merrow",
+   "sex": "M",
+   "birth": {
+    "date": null,
+    "place": null
+   },
+   "death": null,
+   "father": "jonah",
+   "mother": "ines",
+   "living": true
+  },
+  {
+   "id": "jonah",
+   "given": "Jonah",
+   "surname": "Merrow",
+   "sex": "M",
+   "birth": {
+    "date": "1951-04-02",
+    "place": "Port Alder"
+   },
+   "death": {
+    "date": "2019-10-11"
+   },
+   "father": "walter",
+   "mother": "ruth",
+   "link": {
+    "grade": "family"
+   }
+  },
+  {
+   "id": "ines",
+   "given": "Ines",
+   "surname": "Calloway",
+   "sex": "F",
+   "birth": {
+    "date": "1954-08-19",
+    "place": "Saltby"
+   },
+   "death": {
+    "date": "2021-01-30"
+   },
+   "father": "arthur",
+   "mother": null,
+   "link": {
+    "grade": "family"
+   }
+  },
+  {
+   "id": "walter",
+   "given": "Walter",
+   "surname": "Merrow",
+   "sex": "M",
+   "birth": {
+    "date": "1922-02-14",
+    "place": "Port Alder"
+   },
+   "death": {
+    "date": "1990-06-01"
+   },
+   "father": "silas",
+   "mother": "edith"
+  },
+  {
+   "id": "ruth",
+   "given": "Ruth",
+   "surname": "Fennick",
+   "sex": "F",
+   "birth": {
+    "date": "1925-11-05",
+    "place": "Greyfield"
+   },
+   "death": {
+    "date": "2008-03-17"
+   },
+   "father": "amos",
+   "mother": "della"
+  },
+  {
+   "id": "arthur",
+   "given": "Arthur",
+   "surname": "Calloway",
+   "sex": "M",
+   "birth": {
+    "date": "1919",
+    "place": "Saltby"
+   },
+   "death": {
+    "date": "1983"
+   },
+   "father": "henry",
+   "mother": null,
+   "link": {
+    "grade": "weak",
+    "note": "Two men named Henry Calloway lived in Saltby at the time."
+   }
+  },
+  {
+   "id": "henry",
+   "given": "Henry",
+   "surname": "Calloway",
+   "sex": "M",
+   "birth": {
+    "date": "~1885",
+    "place": "Saltby"
+   },
+   "death": {
+    "date": "1941"
+   }
+  },
+  {
+   "id": "silas",
+   "given": "Silas",
+   "surname": "Merrow",
+   "sex": "M",
+   "birth": {
+    "date": "1891-07-30",
+    "place": "Port Alder"
+   },
+   "death": {
+    "date": "1960-12-09"
+   },
+   "father": "gideon",
+   "mother": "clara"
+  },
+  {
+   "id": "edith",
+   "given": "Edith",
+   "surname": "Vance",
+   "sex": "F",
+   "birth": {
+    "date": "1896",
+    "place": "Greyfield"
+   },
+   "death": {
+    "date": "1971"
+   }
+  },
+  {
+   "id": "amos",
+   "given": "Amos",
+   "surname": "Fennick",
+   "sex": "M",
+   "birth": {
+    "date": "1894",
+    "place": "Greyfield"
+   },
+   "death": {
+    "date": "1966"
+   }
+  },
+  {
+   "id": "della",
+   "given": "Della",
+   "surname": "Roy",
+   "sex": "F",
+   "birth": {
+    "date": "1899",
+    "place": null
+   },
+   "death": null
+  },
+  {
+   "id": "gideon",
+   "given": "Capt. Gideon",
+   "surname": "Merrow",
+   "sex": "M",
+   "birth": {
+    "date": "1858-05-21",
+    "place": "Port Alder"
+   },
+   "death": {
+    "date": "1924-09-02"
+   },
+   "father": "nathaniel",
+   "mother": null,
+   "notes": "Master of the schooner Larkspur."
+  },
+  {
+   "id": "clara",
+   "given": "Clara",
+   "surname": "Osgood",
+   "sex": "F",
+   "birth": {
+    "date": "1863",
+    "place": "Port Alder"
+   },
+   "death": {
+    "date": "1937"
+   }
+  },
+  {
+   "id": "nathaniel",
+   "given": "Nathaniel",
+   "surname": "Merrow",
+   "sex": "M",
+   "birth": {
+    "date": "~1820",
+    "place": null
+   },
+   "death": {
+    "date": "1877"
+   }
+  },
+  {
+   "id": "lydia",
+   "given": "Lydia",
+   "surname": "Merrow",
+   "sex": "F",
+   "birth": {
+    "date": "1861",
+    "place": "Port Alder"
+   },
+   "death": {
+    "date": "1940"
+   },
+   "father": "nathaniel",
+   "mother": null
+  },
+  {
+   "id": "rosa",
+   "given": "Rosa",
+   "surname": "Pell",
+   "sex": "F",
+   "birth": {
+    "date": "1888-01-09",
+    "place": "Saltby"
+   },
+   "death": {
+    "date": "1969"
+   },
+   "father": null,
+   "mother": "lydia",
+   "notes": "The first woman to run the Saltby lifeboat station."
+  }
+ ],
+ "marriages": [
+  {
+   "people": [
+    "walter",
+    "ruth"
+   ],
+   "date": "1947-06-14",
+   "place": "Greyfield"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "when": "1883-03",
+   "place": "Port Alder",
+   "text": "Gideon took command of the schooner Larkspur.",
+   "confidence": "documented",
+   "people": [
+    "gideon"
+   ],
+   "sources": [
+    "log"
+   ]
+  },
+  {
+   "id": "c2",
+   "when": "1889-11-20",
+   "place": "Saltby",
+   "text": "The family says Gideon brought 14 people off a wreck in one night.",
+   "confidence": "tradition",
+   "people": [
+    "gideon"
+   ],
+   "sources": [
+    "aunt"
+   ]
+  },
+  {
+   "id": "c3",
+   "when": "1921",
+   "place": "Saltby",
+   "text": "Rosa Pell was put in charge of the lifeboat station.",
+   "confidence": "documented",
+   "people": [
+    "rosa"
+   ],
+   "sources": [
+    "paper"
+   ]
+  },
+  {
+   "id": "c4",
+   "when": "1820",
+   "text": "Nathaniel may have been born across the bay in Greyfield.",
+   "confidence": "speculative",
+   "people": [
+    "nathaniel"
+   ],
+   "sources": [
+    "aunt"
+   ]
+  },
+  {
+   "id": "c5",
+   "when": "1947-06-14",
+   "place": "Greyfield",
+   "text": "Walter Merrow married Ruth Fennick.",
+   "confidence": "probable",
+   "people": [
+    "walter",
+    "ruth"
+   ],
+   "sources": [
+    "paper"
+   ]
+  }
+ ],
+ "sources": {
+  "log": {
+   "title": "Logbook of the Larkspur, 1883 to 1891"
+  },
+  "aunt": {
+   "title": "A recorded talk with a great-aunt"
+  },
+  "paper": {
+   "title": "Saltby Weekly Mail"
+  }
+ }
+}

@@ -1,0 +1,5 @@
+node_modules
+dist
+# Real family data never belongs in this repo.
+/private
+*.ged
